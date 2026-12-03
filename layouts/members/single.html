@@ -12,51 +12,61 @@
 <!-- <code>{{ printf "%#v" $.Site.Data.members }}</code> -->
 
 
+{{ with where $.Site.Data.members.members "level" "map" }}
 <section class="member-category company logo-member">
     <h2><span>$2000/mo</span><br>Map Members</h2>
     <div class="image-grid">
-        {{ range where $.Site.Data.members.members "level" "map" }}
+        {{ range . }}
         {{ partial "filter-member" .}}
         {{end}}
     </div>
 </section>
+{{ end }}
 
 
+{{ with where $.Site.Data.members.members "level" "transduce" }}
 <section class="member-category company logo-member">
     <h2><span>$1000/mo</span><br>Transduce Members</h2>
     <div class="image-grid">
-        {{ range where $.Site.Data.members.members "level" "transduce" }}
+        {{ range . }}
         {{ partial "filter-member" .}}
         {{end}}
     </div>
 </section>
+{{ end }}
 
+{{ with where $.Site.Data.members.members "level" "filter" }}
 <section class="member-category company logo-member">
     <h2><span>$500/mo</span><br>Filter Members</h2>
     <div class="image-grid">
-        {{ range where $.Site.Data.members.members "level" "filter" }}
+        {{ range . }}
         {{ partial "filter-member" .}}
         {{end}}
     </div>
 </section>
+{{ end }}
 
+{{ with where $.Site.Data.members.members "level" "in" (slice "into" "cons" "assoc") }}
 <section class="member-lists">
+    {{ with where $.Site.Data.members.members "level" "into" }}
     <section class="member-category into-member col">
         <h2><span>$200/mo</span><br>Into Members</h2>
         <section class="membership-card">
             <ul>
-                {{ range where $.Site.Data.members.members "level" "into" }}
+                {{ range . }}
                 {{ partial "into-member" . }}
                 {{end}}
             </ul>
         </section>
     </section>
+    {{ end }}
 
+    {{ with where $.Site.Data.members.members "level" "cons" }}
     <section class="member-category cons-member col">
         <h2><span>$100/mo</span><br>Cons Members</h2>
         <section class="membership-card">
             <ul>
-                {{ range where $.Site.Data.members.members "level" "cons" }}
+                {{ range . }}
                 {{ partial "into-member" . }}
                 {{end}}
 
@@ -64,57 +74,61 @@
 
         </section>
     </section>
+    {{ end }}
 
+    {{ with where $.Site.Data.members.members "level" "assoc" }}
     <section class="member-category assoc-member col">
         <h2><span>$50/mo</span><br>Assoc Members</h2>
         <section class="membership-card">
             <ul>
-                {{ range where $.Site.Data.members.members "level" "assoc" }}
+                {{ range . }}
                 {{ partial "into-member" . }}
                 {{end}}
             </ul>
         </section>
     </section>
+    {{ end }}
 </section>
+{{ end }}
 
+{{ with where (where $.Site.Data.members.members "level" "developer") "founding" true }}
 <section class="member-category founding-developer col">
     <h2>Founding Developer Members ⭐</h2>
     <section class="membership-card">
-        {{ $members := (where $.Site.Data.members.members "level" "developer") }}
-        {{ $founders := (where $members "founding" true )}}
-        {{ $names := (apply $founders "index" "." "name")}}
+        {{ $names := (apply . "index" "." "name")}}
         {{ delimit $names ", " }}.
     </section>
 </section>
+{{ end }}
 
+{{ with where (where $.Site.Data.members.members "level" "developer") "founding" false }}
 <section class="member-category developer col">
     <h2>Developer Members</h2>
     <section class="membership-card">
-        {{ $members := (where $.Site.Data.members.members "level" "developer") }}
-        {{ $founders := (where $members "founding" false )}}
-        {{ $names := (apply $founders "index" "." "name")}}
+        {{ $names := (apply . "index" "." "name")}}
         {{ delimit $names ", " }}.
     </section>
 </section>
+{{ end }}
 
+{{ with where (where $.Site.Data.members.members "level" "contributing") "founding" true }}
 <section class="member-category contributing col">
     <h2>Founding Contributing Members ⭐</h2>
     <section class="membership-card">
-        {{ $members := (where $.Site.Data.members.members "level" "contributing") }}
-        {{ $founders := (where $members "founding" true )}}
-        {{ $names := (apply $founders "index" "." "name")}}
+        {{ $names := (apply . "index" "." "name")}}
         {{ delimit $names ", " }}.
     </section>
 </section>
+{{ end }}
 
+{{ with where (where $.Site.Data.members.members "level" "contributing") "founding" false }}
 <section class="member-category contributing col">
     <h2>Contributing Members</h2>
     <section class="membership-card">
-        {{ $members := (where $.Site.Data.members.members "level" "contributing") }}
-        {{ $founders := (where $members "founding" false )}}
-        {{ $names := (apply $founders "index" "." "name")}}
+        {{ $names := (apply . "index" "." "name")}}
         {{ delimit $names ", " }}.
     </section>
 </section>
+{{ end }}
 
 {{ end }}
