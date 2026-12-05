@@ -6,13 +6,13 @@ type: page
 
 The Clojurists Together board is made up of:
 
-- Daniel Compton - Secretary/Treasurer (2017 to present)
-- Heather Moore-Farley (2021 to present)
-- Laurens Van Houtven - President (2018 to present)
-- Lorelai Lyons (2024 to present)
-- Maria Geller (2017 to present)
-- Christoph Neumann (2025 to present)
-- Daniel Slutsky (2025 to present)
+- Daniel Compton - President (2017 to present)  
+- Heather Moore-Farley (2021 to present)  
+- Lorelai Lyons (2024 to present)  
+- Christoph Neumann - Treasurer/Sectreary (2025 to present)  
+- Daniel Slutsky (2025 to present)   
+- Arthur Fücher  (2026 to present)  
+- Chris Oakman (2026 to present)  
 
 
 The Board is responsible for governing the project, selecting which projects are sponsored, administering the project, and interacting with sponsors.
@@ -26,8 +26,9 @@ Annual elections are held to elect the board for the following year. The most re
 ## Alumni
 
 Previous members of the Clojurists Together board are:
-
-- Felix Barbalet (2023 to 2025)
+- Maria Geller (2017 to 2026)  
+- Laurens Van Houtven - President (2018 to 2026)  
+- Felix Barbalet (2023 to 2025)  
 - Max Penet (2023 to 2025)
 - Chris Nuernberger (2021 to 2023)
 - Ikuru Kyogoku (2021 to 2023)
