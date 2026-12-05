@@ -21,7 +21,7 @@ Clojurists Together has also hired Kathy Davis as a part-time administrative ass
 
 Legally, the Clojurists Together Foundation is a 501 (c)(6) nonprofit corporation registered in Delaware.  
 
-Annual elections are held to elect the board for the following year. The most recent elections were held in October 2025.
+Annual elections are held to elect the board for the following year. The most recent elections were held in November 2026.
 
 ## Alumni
 
