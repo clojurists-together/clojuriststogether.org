@@ -195,13 +195,6 @@
     "level" : "cons",
     "founding" : false
   }, {
-    "name" : "Eric Normand",
-    "member_type" : "company",
-    "url" : "https://ericnormand.me/",
-    "logo" : null,
-    "level" : "cons",
-    "founding" : false
-  }, {
     "name" : "ELiT Ltd",
     "member_type" : "company",
     "url" : "https://englishlanguageitutoring.com/",
@@ -1080,7 +1073,7 @@
     "founding" : false
   } ],
   "member_stats" : {
-    "company" : 35,
+    "company" : 34,
     "developer" : 164
   }
 }
