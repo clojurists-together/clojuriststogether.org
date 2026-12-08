@@ -244,6 +244,13 @@
     "founding" : false,
     "tagline" : "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data."
   }, {
+    "name" : "Jomco BV",
+    "member_type" : "company",
+    "url" : "https://jomco.nl/",
+    "logo" : null,
+    "level" : "cons",
+    "founding" : false
+  }, {
     "name" : "Ben Brinckerhoff",
     "member_type" : "developer",
     "level" : "contributing",
@@ -1065,7 +1072,7 @@
     "founding" : false
   } ],
   "member_stats" : {
-    "company" : 33,
+    "company" : 34,
     "developer" : 164
   }
 }
