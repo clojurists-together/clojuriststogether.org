@@ -9,15 +9,16 @@ draft: True
 
 Greetings Clojurists Together Members! 
 
-We put out the call - and were inundated with applications for 2027 Annual Funding!  We received 39 applications. The board reviewed and decided to present 18 finalists to the membership for their vote. In addition to the quality and the potential impact of the projects described, we considered:  
+We put out the call - and were inundated with applications for 2027 Annual Funding!  We received 39 applications. The board reviewed and has decided to present 18 finalists to the membership for your vote. In addition to the quality and the potential impact of the projects described, we considered:  
 - the applicants' track record working with Clojure and with the Clojure community   
-- the project status and community usage (existing or new)  
-- the applicants' direct involvement in developing the proposal (as opposed to being written entirely or almost entirely by AI)  
+- the project status (existing or new) and community usage   
+- the applicants' direct involvement in developing the proposal (as opposed to being written entirely or almost entirely by AI)  <br>  
+
 We offer funding for new or smaller projects throughout the year - so those who did not make the finalists list or the final awards can always take advantage of those opportnities.   
 
 Now it is up to you, the members, to select the 4 developers who will each receive $1,400 monthly stipends (for a total of $16,800 USD). **Be on the lookout for an email that contains the link to your Ranked Vote ballot.** Deadline for voting is **18 December 2026** 11:59 pm. Pacific Time. 
 
-This unfortunately is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members have needed to tighten their budgets for 2027 which had a direct impact on the number of projects and amount of funding awards we can award in 2027. We are hoping you can help us engage leadership in your organization if you are not already a member or perhaps consider an increase in your membership level.  
+**We also need your help!** Unfortunately this is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members need to tighten their budgets for 2027 which has had a direct impact on the number of projects and amount of funding awards we can award in 2027. We are hoping you can help us engage the leadership and decision-makers of your organization if you are not already a member or perhaps consider an increase in your membership level.  
 
 You can review past long-term project updates on our [website](https://www.clojuriststogether.org/news/) to get an idea of what past annual (or long-term) funding recipients have been able to accomplish with your support (pretty amazing!)
 
@@ -84,7 +85,7 @@ I want to follow the same approach for this project. I'll share early results in
 
 This opportunity is also particularly important for my professional development, as I am about to begin my career. Working closely with an international open-source community, learning from experienced developers and language maintainers, and contributing tools that address real-world needs will be a valuable foundation for my career as a software engineer and researcher.
 
-[Back to list](#applicants)
+[Back to list](#applicants)<br>  
 
 ---
 
