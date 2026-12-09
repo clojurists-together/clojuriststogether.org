@@ -9,7 +9,7 @@ draft: True
 
 Greetings Clojurists Together Members! 
 
-We put out the call - and were inundated with applications for 2027 Annual Funding!  We received 39 applications. The board reviewed and has decided to present 18 finalists to the membership for your vote. In addition to the quality and the potential impact of the projects described, we considered:  
+We put out the call - and were inundated with applications for 2027 Annual Funding!  We received 29 applications. The board reviewed and has decided to present 18 finalists to the membership for your vote. In addition to the quality and the potential impact of the projects described, we considered:  
 - the applicants' track record working with Clojure and with the Clojure community   
 - the project status (existing or new) and community usage   
 - the applicants' direct involvement in developing the proposal (as opposed to being written entirely or almost entirely by AI)  <br>  
