@@ -18,7 +18,7 @@ We offer funding for new or smaller projects throughout the year - so those who 
 
 Now it is up to you, the members, to select the 4 developers who will each receive $1,400 monthly stipends (for a total of $16,800 USD). **Be on the lookout for an email that contains the link to your Ranked Vote ballot.** Deadline for voting is **18 December 2026** 11:59 pm. Pacific Time. 
 
-**We also need your help!** Unfortunately this is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members need to tighten their budgets for 2027 which has had a direct impact on the number of projects and amount of funding awards we can award in 2027. We are hoping you can help us engage the leadership and decision-makers of your organization if you are not already a member or perhaps consider an increase in your membership level.  
+**We also need your help!** Unfortunately this is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members need to tighten their budgets for 2027 which has had a direct impact on the number of projects and amount of funding we can award in 2027. We are hoping you can help us engage the leadership and decision-makers of your organization if you are not already a member or perhaps consider an increase in your membership level.  
 
 You can review past long-term project updates on our [website](https://www.clojuriststogether.org/news/) to get an idea of what past annual (or long-term) funding recipients have been able to accomplish with your support (pretty amazing!)
 
