@@ -1,9 +1,9 @@
 ---
 title: "Vote on 2027 Annual Funding"
-date: "2026-12-09T14:00:00+12:00"
+date: "2026-12-10T14:00:00+12:00"
 author: Kathy Davis
 summary: "It Is Up To You to Decide Who Will Receive Funding"
-draft: True 
+ 
 ---
 
 
@@ -791,9 +791,7 @@ I maintain three related projects:
 
 Clave improvements: Renewal windows are shortening and Clave needs more testing in this area. I also need to implement the new DNS-PERSIST-01 challenge, a new extension to the ACME RFC.
 
-For both Busker and Clave I need to do the work to ensure the post-quantum cryptography transition goes smooth. This includes shipping ML-DSA account keys for Clave, and add support for obtaining and renewing post-quantum certificates.
-
-(draft-ietf-acme-profiles-03, draft-ietf-plants-merkle-tree-certs-09)
+For both Busker and Clave I need to do the work to ensure the post-quantum cryptography transition goes smooth. This includes shipping ML-DSA account keys for Clave, and add support for obtaining and renewing post-quantum certificates.(draft-ietf-acme-profiles-03, draft-ietf-plants-merkle-tree-certs-09)  
 
 For protocol53 I will add support for common cloud providers, AWS Route53, Hetzer, and GCP.
 
@@ -967,7 +965,7 @@ Increasing Adoption of Clojure. 'AI' is everywhere and having a good 'AI Story' 
 
 ### What do you plan to work on throughout the year?
 
-p'lisp: a Clojure dialect in Rust that starts instantly and runs where the JVM and JavaScript don't fit.
+**p'lisp:** a Clojure dialect in Rust that starts instantly and runs where the JVM and JavaScript don't fit.
 
 Source: [github.com/playplisp/plisp](https://github.com/playplisp/plisp) (MIT OR Apache-2.0). Try it: [playplisp.com/try](https://playplisp.com/try)
 
