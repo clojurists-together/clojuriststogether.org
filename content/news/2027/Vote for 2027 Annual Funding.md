@@ -10,6 +10,7 @@ draft: True
 Greetings Clojurists Together Members! 
 
 We put out the call - and were inundated with applications for 2027 Annual Funding!  We received 29 applications. The board reviewed and has decided to present 18 finalists to the membership for your vote. In addition to the quality and the potential impact of the projects described, we considered:  
+
 - the applicants' track record working with Clojure and with the Clojure community   
 - the project status (existing or new) and community usage   
 - the applicants' direct involvement in developing the proposal (as opposed to being written entirely or almost entirely by AI)  <br>  
@@ -18,7 +19,12 @@ We offer funding for new or smaller projects throughout the year - so those who 
 
 Now it is up to you, the members, to select the 4 developers who will each receive $1,400 monthly stipends (for a total of $16,800 USD). **Be on the lookout for an email that contains the link to your Ranked Vote ballot.** Deadline for voting is **18 December 2026** 11:59 pm. Pacific Time. 
 
-**We also need your help!** Unfortunately this is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members need to tighten their budgets for 2027 which has had a direct impact on the number of projects and amount of funding we can award in 2027. We are hoping you can help us engage the leadership and decision-makers of your organization if you are not already a member or perhaps consider an increase in your membership level.  
+**We also need your help!** Unfortunately this is a reduction from our past Annual funding awards ($18K to 5 developers). Several of our larger members need to tighten their budgets for 2027 which has had a direct impact on the number of projects and amount of funding we can award in 2027. You can help by raising Clojurists Together with the leadership and decision-makers of your organization:
+
+1. **Not a member yet?**, join as a [company member](https://www.clojuriststogether.org/companies/)
+2. **Already a member?** Thank you! Please consider increasing your membership level.
+
+If you'd like to help talk to your leadership team but are not sure where to start, get in contact [hi@clojuriststogether.org](mailto:hi@clojuriststogether.org), we have some resources and can help put together a business case for joining Clojurists Together.
 
 You can review past long-term project updates on our [website](https://www.clojuriststogether.org/news/) to get an idea of what past annual (or long-term) funding recipients have been able to accomplish with your support (pretty amazing!)
 
