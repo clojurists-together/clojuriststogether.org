@@ -1266,10 +1266,16 @@
       "member_type": "developer",
       "level": "developer",
       "founding": false
+    },
+    {
+      "name": "Neal",
+      "member_type": "developer",
+      "level": "contributing",
+      "founding": false
     }
   ],
   "member_stats": {
     "company": 34,
-    "developer": 165
+    "developer": 166
   }
 }
