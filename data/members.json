@@ -1272,10 +1272,16 @@
       "member_type": "developer",
       "level": "contributing",
       "founding": false
+    },
+    {
+      "name": "Corfield",
+      "member_type": "developer",
+      "level": "contributing",
+      "founding": false
     }
   ],
   "member_stats": {
     "company": 34,
-    "developer": 166
+    "developer": 167
   }
 }
