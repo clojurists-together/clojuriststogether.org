@@ -764,6 +764,12 @@
       "founding": false
     },
     {
+      "name": "Daniel Compton",
+      "member_type": "developer",
+      "level": "contributing",
+      "founding": false
+    },
+    {
       "name": "Alexander Solovyov",
       "member_type": "developer",
       "level": "contributing",
@@ -1282,6 +1288,6 @@
   ],
   "member_stats": {
     "company": 34,
-    "developer": 167
+    "developer": 168
   }
 }
