@@ -2,17 +2,20 @@
 title: "Dec. 2026 Short Term Project Updates"  
 date: 2026-12-12T14:00:00+12:00  
 author: Kathy Davis  
-summary: News from Jeremiah Coyle, Ethan Miller 
+summary: News from Jeremiah Coyle, Cvetomir Domiv, and Ethan Miller 
 
 
 
 
 ---
-Here are the second updates for $9K projects funded in Q3 2026.  You can find overviews of these projects in the [original funding announcement](https://www.clojuriststogether.org/news/q3-2026-funding-announcement/). Have fun diving in - Thanks everyone!   
+Here are the second updates for $9K projects funded in Q3 2026.  You can find overviews of these projects in the [original funding announcement](https://www.clojuriststogether.org/news/q3-2026-funding-announcement/). We also have a second report from a [Q2 $9k project](https://www.clojuriststogether.org/news/q2-2026-funding-announcement/#cvetomir-dimov-scicloj-documentation-and-plotting-libraries). Have fun diving in - Thanks everyone!   
 
+**Q3 2026**  
 - [Jeremiah Coyle: Documentation and Design Services for Key Community Projects: Malli, Squint, Flowstorm, ECA](#design-services-for-key-community-projects-jeremiah-coyle)  
 - [Ethan Miller: Tablecloth](#tablecloth-ethan-miller)     <br>
 
+**Q2 2026**  
+- [Cvetomir Domiv: SciCloj Documentation and Plotting Libraries](#scicloj-documentation-and-plotting-libraries-cvetomir-domiv)  
 <br>
 
 
@@ -408,7 +411,20 @@ This also lays groundwork for [tablecloth.time](https://github.com/scicloj/table
 
 - Get #228 and #229 merged, and work through the remaining code-generation steps as far as time allows.
 - Finish the melody analysis and write the tutorial. This is the priority for December.
-- Lifting more operations into the Column API (goal 3) depends on finishing the generator work, so it will mostly fall outside this grant period. I'll cover where it stands in the final report.
+- Lifting more operations into the Column API (goal 3) depends on finishing the generator work, so it will mostly fall outside this grant period. I'll cover where it stands in the final report. <br>
+
+---
+
+## SciCloj Documentation and Plotting Libraries: Cvetomir Domiv  
+Q2 2026 $9K Report 2. Published December 1, 2026  
+
+During the second period, the project continued along two lines. First, the dashboard library *dashje* was further developed. This included working on the Input Map, which would then be parsed and rendered as a dashboard. An Input Map parser was added to the UI and its schema was defined in Malli. The code interface for creating Input Map was also created. The work around Input Map was also documented. Finally, a Clojure Civitas article describing the *dashje* was written.  
+
+The second line of work was around porting the dataset library *tablecloth* to Clojurescript. Five files have already been ported, which inclue 4 files from tablecloth.api ("columns.clj", "dataset.clj", "rows,clj" and "utils.clj") and a file from tablecloth.utils ("strings.clj").   
+
+
+
+
 
 
 
