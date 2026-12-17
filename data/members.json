@@ -1284,10 +1284,16 @@
       "member_type": "developer",
       "level": "contributing",
       "founding": false
+    },
+    {
+      "name": "Tomáš Baránek",
+      "member_type": "developer",
+      "level": "contributing",
+      "founding": false
     }
   ],
   "member_stats": {
     "company": 34,
-    "developer": 168
+    "developer": 169
   }
 }
