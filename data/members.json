@@ -368,12 +368,6 @@
       "founding": false
     },
     {
-      "name": "Thomas Heller",
-      "member_type": "developer",
-      "level": "contributing",
-      "founding": false
-    },
-    {
       "name": "Thomas Connors",
       "member_type": "developer",
       "level": "contributing",
@@ -1294,6 +1288,6 @@
   ],
   "member_stats": {
     "company": 34,
-    "developer": 169
+    "developer": 168
   }
 }
