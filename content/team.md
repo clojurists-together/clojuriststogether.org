@@ -9,7 +9,7 @@ The Clojurists Together board is made up of:
 - Daniel Compton - President (2017 to present)  
 - Heather Moore-Farley (2021 to present)  
 - Lorelai Lyons (2024 to present)  
-- Christoph Neumann - Treasurer/Sectreary (2025 to present)  
+- Christoph Neumann - Treasurer/Secretary (2025 to present)  
 - Daniel Slutsky (2025 to present)   
 - Arthur Fücher  (2026 to present)  
 - Chris Oakman (2026 to present)  
