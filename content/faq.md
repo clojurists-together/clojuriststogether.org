@@ -23,19 +23,23 @@ Clojurists Together is run by a board made up of developers in the Clojure Commu
 
 ## How do members help influence project selections?
 
-Every quarter before we select projects for a funding round, we send all our members a survey, asking for their feedback on what projects, tools, and areas of the Clojure ecosystem they think would benefit from being sponsored.
+Before we select projects for quarters 2 and 3 funding rounds, we send all our members a survey, asking for their feedback on what projects, tools, and areas of the Clojure ecosystem they think would benefit from being sponsored.
 
 ## Who picks the winners?
 
-The Clojurists Together [board members](/team) look at the projects that applied for that quarter and each vote on which projects they think will be the best fit for what our members are looking for. You can see more about the process on our [open-source](/open-source) application page.
+The Clojurists Together [board members](/team) reviews short-term projects submitted for that quarter and each vote on which projects they think will be the best fit for what our members are looking for. You can see more about the process on our [open-source](/open-source) application page.
 
 ## How do you decide on the structure of the grants?
 
-Currently the grant structure is:
+Currently the grant structure is:  
 
-* Every three months
-* Fund four projects
-* $3,000/mo ($9,000/quarter)
+**Short term projects:** 
+* Quarters 2 and 3
+* Fund four projects each quarter (two $6K and two $2K)
+* $16,000 USD/quarter  <br>
+
+**Annual Awards:** 
+* We award 4-5 developers an annual stipend of $16,800 - 18,000 USD total per year - paid monthly. Developers submit applications and the board selects the slate which members vote on. 
 
 The paperwork required to administer the grants stays roughly the same even if the funding length or funding amount changes. At our current levels of support, funding more projects for less money, or doing more frequent funding rounds would add more administrative overhead. However we are still interested in alternative funding models. If you have any ideas, please let us know.
 
