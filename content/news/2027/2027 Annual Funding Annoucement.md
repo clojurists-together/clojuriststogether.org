@@ -57,4 +57,5 @@ https://github.com/jeaye
 
 
 ## Thanks
-Thanks again  to all of our members for selecting these developers. If it wasn't for your generous support, this wouldn't be possible. A special thanks goes to Latacora, Roam Research, Whimsical, Nubank, Cisco, JUXT, Metosin, Solita, Grammarly, Nextjournal, ClojureStream, Shortcut, Flexiana, Toyokumo,doctronic, and 180° Seguros. They have all contributed significant amounts to Clojurists Together which helps us award $90,000 in long-term funding to Clojure developers in the coming year.   
+Thanks again  to all of our members for selecting these developers. If it wasn't for your generous support, this wouldn't be possible. 
+A special thanks goes to Latacora, Roam Research, Whimsical, Nubank, Cisco, JUXT, Solita, Nextjournal, Shortcut, Flexiana, Toyokumo,doctronic, Pitch, Metabase, Eric Normand, Jepsen, Sharetribe, Cognician, Fincite Management, Nubizzi, Bloom, Ardoq, Joshua Miller, Codesmith GmbH, Biota SL, Xcoo, Mastodon, Mediquest, oiiku, ardoq, Matrix Operations, Strategic Blue, Singlewire Software, Elit Ltd, and Thorax . Thank you to new members who committed to the mission: TenkeKraft, Jomco BV, and tegonal Genossenschaft.  They all contributed significant amounts to Clojurists Together in 2026 which helped us award $67,200 in long-term funding to Clojure developers in 2027.  
