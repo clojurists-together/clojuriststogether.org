@@ -8,7 +8,7 @@ summary: "Congratulations to the 4 developers who will receive $1.4k/month for 1
 
 ---
 
-The votes are in!! Clojurists Together members have voted to to fund 4 developers $1,400 USD/month for 12 months ($67,200 USD total!).  
+The votes are in!! Clojurists Together members have voted to fund 4 developers $1,400 USD/month for 12 months ($67,200 USD total!).  
 We're pleased to announce the following developers who will be funded:  
 
 [Bozhidar Batsov](#bozhidar-batsov)   
