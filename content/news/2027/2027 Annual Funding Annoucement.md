@@ -3,7 +3,7 @@ title: "Clojurists Together 2027 Annual Funding Announcement"
 date: 2026-12-22T14:00:00+12:00
 author: Kathy Davis
 summary: "Clojurists Together is funding 4 developers $1.4k/month for 12 months"
-draft: True
+
 
 
 ---
