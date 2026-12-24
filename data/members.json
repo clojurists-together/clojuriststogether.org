@@ -68,6 +68,14 @@
       "founding": false
     },
     {
+      "name": "Ardoq AS",
+      "member_type": "company",
+      "url": "https://www.ardoq.com/",
+      "logo": null,
+      "level": "cons",
+      "founding": false
+    },
+    {
       "name": "Nubank",
       "member_type": "company",
       "url": "https://nubank.com.br",
@@ -275,6 +283,14 @@
       "url": "https://jomco.nl/",
       "logo": null,
       "level": "cons",
+      "founding": false
+    },
+    {
+      "name": "tegonal Genossenschaft",
+      "member_type": "company",
+      "url": "https://tegonal.com",
+      "logo": null,
+      "level": "assoc",
       "founding": false
     },
     {
@@ -1287,7 +1303,7 @@
     }
   ],
   "member_stats": {
-    "company": 34,
+    "company": 35,
     "developer": 168
   }
 }
