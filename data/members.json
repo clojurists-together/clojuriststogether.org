@@ -175,7 +175,7 @@
       "member_type": "company",
       "url": "https://whimsical.com",
       "logo": "/logos/whimsical.svg",
-      "level": "map",
+      "level": "cons",
       "founding": false,
       "tagline": "A collaboration medium combining docs and whiteboards. Powered by Clojure!"
     },
@@ -487,12 +487,6 @@
     },
     {
       "name": "Andre Richards",
-      "member_type": "developer",
-      "level": "contributing",
-      "founding": false
-    },
-    {
-      "name": "Yiu Ming Huynh",
       "member_type": "developer",
       "level": "contributing",
       "founding": false
@@ -1304,6 +1298,6 @@
   ],
   "member_stats": {
     "company": 35,
-    "developer": 168
+    "developer": 167
   }
 }
