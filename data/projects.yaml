@@ -1,4 +1,4 @@
-# Long term funding 2026
+# Long term funding 2027
 # Q1 2023
 # Q2 2023
 # Q3 2023
@@ -11,36 +11,57 @@
 # Q3 2026
 
 
-- name: Bohzidar Batsov
+- name: Bozhidar Batsov
+  tier: Long-term (USD 1.4k/month)
+  date: 2027-01-01
+  round: Long-term 2027
+  current: true
+- name: Michiel Borkent
+  tier: Long-term (USD 1.4k/month)
+  date: 2027-01-01
+  round: Long-term 2027
+  current: true
+- name: Eric Dallo
+  tier: Long-term (USD 1.4k/month)
+  date: 2027-01-01
+  round: Long-term 2027
+  current: true
+- name: Jeaye Wilkerson
+  tier: Long-term (USD 1.4k/month)
+  date: 2027-01-01
+  round: Long-term 2027
+  current: true
+- name: Toby Crawley and Daniel Compton (Clojars Maintenance)
+  tier: Long-term (USD 1.4k/month)
+  date: 2027-01-01
+  round: Long-term 2027
+  current: true
+
+
+- name: Bozhidar Batsov
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 - name: Michiel Borkent
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 - name: Clojure Camp
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 - name: Eric Dallo
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 - name: Jeaye Wilkerson
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 - name: Toby Crawley and Daniel Compton (Clojars Maintenance)
   tier: Long-term (USD 1.5k/month)
   date: 2026-01-01
   round: Long-term 2026
-  current: true
 
 
 - name: Michiel Borkent
