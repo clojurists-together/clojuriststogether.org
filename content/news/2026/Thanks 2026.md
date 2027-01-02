@@ -23,7 +23,7 @@ In 2026, we funded a total of 9 short-term projects and 16 developers ($161,000 
 
 <img width="490" height="273" alt="Q3 2026  Projects EOY Thanks" src="https://github.com/user-attachments/assets/d595333e-6906-492e-baed-7e06f7ad85ed" />  
 
-### The developer’s work we fund is highly valued - and used daily.  
+### The developers' work we fund is highly valued - and used daily.  
 In addition to requesting specific tools and improvements, we have heard a consistent call for better documentation (content, presentation, and organization) and more support for engaging and supporting new Clojure users. This year, we received and funded several proposals that focused on these needs and will continue to encourage work in these areas. It is great to see that so many of you refer to and rely on the work the developers have undertaken throughout the year.
 
 <img width="522" height="212" alt="image" src="https://github.com/user-attachments/assets/1b5ebb4d-ee83-4fd9-9c2a-b1e5dd2eee5a" />  
