@@ -52,7 +52,8 @@ We held our 2026 Annual Members’ meeting on Nov. 17th. You elected two new boa
 
 **In response, the Board will be focusing on the following objectives.** Members are invited to participate in these work groups - just let us know at hi@clojuriststogether.org:  
 - Undertake targeted company outreach to build company memberships and increase funding available for projects. We will also explore project-specific funding with companies who are willing to fund specific projects with the caveat that they benefit the Clojure community at large. This effort is already underway.  
-- Expand awareness of Clojurists Together on social media platforms and at events. We are completing our first video interview in Jan. 2027. Increase engagement by sharing success cases and developers’ journeys and projects.  
+- Expand awareness of Clojurists Together on social media platforms and at events. We are completing our first video interview in Jan. 2027.
+- Increase engagement by sharing success cases and developers’ journeys and projects.  
 - Increase awareness of our on-call Clojars support and maintenance.  
 - Explore additional services and support that Clojurists Together can offer members and Clojurists.  
 - Continue to closely monitor AI and its use/impact in the Clojure community.   
